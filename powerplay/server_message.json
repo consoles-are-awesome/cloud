@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "message": "Welcome to PowerPlay! After 9 months of development, hopefully it has been worth the wait.",
-  "type": "Information",
-  "sent_at": "2026-04-20T06:34:58Z",
+  "message": "A potential Remote Code Execution (RCE) vulnerability affecting Source 1 games, including TF2, has been reported by trusted community developers. Out of caution, it's recommended to avoid multiplayer servers until there's further clarification or a security patch from Valve.",
+  "type": "Warning",
+  "sent_at": "2026-12-06T20:55:49Z",
   "expires_at": null,
-  "link": "https://www.youtube.com/watch?v=8tsHkpesBdY"
+  "link": ""
 }
