@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "message": "A potential Remote Code Execution (RCE) vulnerability affecting Source 1 games, including TF2, has been reported by trusted community developers. Out of caution, it's recommended to avoid multiplayer servers until there's further clarification or a security patch from Valve.",
-  "type": "Warning",
-  "sent_at": "2026-12-06T20:55:49Z",
-  "expires_at": null,
-  "link": "https://github.com/ValveSoftware/Source-1-Games/issues/8508"
+  "message": "Merry Smissmas 2026, mercenaries! What's on your wishlist? A new update? HA! Patience, mate! Get out there, make some noise, and make some memories worth writing about. Something tells me the next chapter of Your Story is going to pack one hell of a punch!",
+  "type": "Information",
+  "sent_at": "2026-12-14T20:30:56Z",
+  "expires_at": "2027-01-01T07:59:59Z",
+  "link": "https://www.teamfortress.com/post.php?id=235677"
 }
